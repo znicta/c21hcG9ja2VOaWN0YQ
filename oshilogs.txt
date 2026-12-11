@@ -12,35 +12,43 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nicta =====
-[1]Nicta       |15:14:12 | 10-12-2026| login OK @znicta | score=4460 rank=1057
-[1]Nicta       |15:14:12 | 10-12-2026| serverTime=2026-12-10T15:14:12.000Z local=2026-12-10T15:14:12.374Z
+[1]Nicta       |16:16:53 | 11-12-2026| login OK @znicta | score=4480 rank=1049
+[1]Nicta       |16:16:53 | 11-12-2026| serverTime=2026-12-11T16:16:53.000Z local=2026-12-11T16:16:53.604Z
 --> [1]Nicta menjalankan: Claim Daily
-[1]Nicta       |15:14:13 | 10-12-2026| daily: OK +10 poin score=4470
---> [1]Nicta menjalankan: Auto All Tasks (1 pending)
-[1]Nicta       |15:14:15 | 10-12-2026| [1/1] b3362d10 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b3362d10-7cb3-41e0-84ba-a6e6d016e266","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213086587465987 | proof=https://x.com/znicta/status/2131044562901549127
-[1]Nicta       |15:14:15 | 10-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nicta       |15:14:16 | 10-12-2026| [1/1] b3362d10 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b3362d10-7cb3-41e0-84ba-a6e6d016e266","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130865874659876 | proof=https://x.com/znicta/status/2131044576959140320
+[1]Nicta       |16:16:55 | 11-12-2026| daily: OK +10 poin score=4490
+--> [1]Nicta menjalankan: Auto All Tasks (5 pending)
+[1]Nicta       |16:16:58 | 11-12-2026| [1/5] 401d2268 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213134013941903 | proof=https://x.com/znicta/status/2131422557498280905
+[1]Nicta       |16:16:58 | 11-12-2026| delay 10s...
+[1]Nicta       |16:17:12 | 11-12-2026| [2/5] 23c50faa (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213134013941903 | proof=https://x.com/znicta/status/2131422576832105943
+[1]Nicta       |16:17:12 | 11-12-2026| delay 10s...
+[1]Nicta       |16:17:25 | 11-12-2026| [3/5] c219f785 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213134013941903 | proof=https://x.com/znicta/status/2131422518111803550
+[1]Nicta       |16:17:25 | 11-12-2026| delay 10s...
+[1]Nicta       |16:17:40 | 11-12-2026| [4/5] aeefe01a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213134013941903 | proof=https://x.com/znicta/status/2131422553745804097
+[1]Nicta       |16:17:40 | 11-12-2026| delay 10s...
+[1]Nicta       |16:17:52 | 11-12-2026| [5/5] 820ce704 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213134013941903 | proof=https://x.com/znicta/status/2131422719813430834
+[1]Nicta       |16:17:52 | 11-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Nicta       |16:17:54 | 11-12-2026| [1/1] 401d2268 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2131340139419033 | proof=https://x.com/znicta/status/2131422644311862973
 --> [1]Nicta menjalankan: Watch Anime
-[1]Nicta       |15:14:17 | 10-12-2026| watch: semua video sudah completed
+[1]Nicta       |16:17:55 | 11-12-2026| watch: semua video sudah completed
 --> [1]Nicta menjalankan: Read Article
-[1]Nicta       |15:14:18 | 10-12-2026| news: 38/38 artikel selesai dibaca
-[1]Nicta       |15:14:19 | 10-12-2026| mint eligibility: {"userId":"1874634707763421184","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@znicta","status":"submitted","revision":"cdccf3c2-2521-47b0-98f0-834e9b1f3cdb","
-[1]Nicta       |15:14:19 | 10-12-2026| news: semua artikel sudah dibaca
+[1]Nicta       |16:17:56 | 11-12-2026| news: 38/38 artikel selesai dibaca
+[1]Nicta       |16:17:58 | 11-12-2026| mint eligibility: {"userId":"1874634707763421184","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@znicta","status":"submitted","revision":"cdccf3c2-2521-47b0-98f0-834e9b1f3cdb","
+[1]Nicta       |16:17:58 | 11-12-2026| news: semua artikel sudah dibaca
 --> [1]Nicta menjalankan: Quiz Anime
 --> [1]Nicta menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nicta       |15:14:20 | 10-12-2026| music: kedua misi sudah tercapai, stop
-[1]Nicta       |15:14:20 | 10-12-2026| mission music-listens-10: sudah diklaim
-[1]Nicta       |15:14:20 | 10-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nicta       |15:14:20 | 10-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nicta       |16:18:01 | 11-12-2026| music: kedua misi sudah tercapai, stop
+[1]Nicta       |16:18:02 | 11-12-2026| mission music-listens-10: sudah diklaim
+[1]Nicta       |16:18:02 | 11-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nicta       |16:18:02 | 11-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nicta menjalankan: Claim Missions
-[1]Nicta       |15:14:21 | 10-12-2026| mission music-listens-10: sudah diklaim
-[1]Nicta       |15:14:21 | 10-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nicta       |15:14:21 | 10-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nicta       |16:18:02 | 11-12-2026| mission music-listens-10: sudah diklaim
+[1]Nicta       |16:18:02 | 11-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nicta       |16:18:02 | 11-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nicta menjalankan: Check Eligibility
 
 --- eligibility [1]Nicta ---
-  @znicta | score=4460 rank=1057
-  tasks    [#################---] 5/6
+  @znicta | score=4480 rank=1049
+  tasks    [######--------------] 2/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -51,17 +59,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nicta menjalankan: Read Manga
-[1]Nicta       |15:14:23 | 10-12-2026| manga: 0/13 chapter belum completed
+[1]Nicta       |16:18:08 | 11-12-2026| manga: 0/13 chapter belum completed
 --> [1]Nicta menjalankan: Get Gift
-[1]Nicta       |15:14:25 | 10-12-2026| gift: 3/12 belum diterima
-[1]Nicta       |15:14:26 | 10-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nicta       |15:14:28 | 10-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nicta       |15:14:31 | 10-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nicta       |16:18:12 | 11-12-2026| gift: 3/12 belum diterima
+[1]Nicta       |16:18:14 | 11-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nicta       |16:18:17 | 11-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nicta       |16:18:20 | 11-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nicta menjalankan: Setup Profile
-[1]Nicta       |15:14:33 | 10-12-2026| profile: bio="https://x.com/znicta" fav=oshi rewardAt=1791690736
-[1]Nicta       |15:14:33 | 10-12-2026| profile: bonus sudah diklaim, skip
+[1]Nicta       |16:18:24 | 11-12-2026| profile: bio="https://x.com/znicta" fav=oshi rewardAt=1791690736
+[1]Nicta       |16:18:24 | 11-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Nicta menjalankan: Bind Wallet
-[1]Nicta       |15:14:33 | 10-12-2026| wallet: sudah terikat 8j4wsqBNJ9... (solana)
+[1]Nicta       |16:18:24 | 11-12-2026| wallet: sudah terikat 8j4wsqBNJ9... (solana)
 
 == RINGKASAN ==
-- Nicta: daily=claimed | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Nicta: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
